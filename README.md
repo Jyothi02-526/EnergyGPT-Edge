@@ -109,7 +109,6 @@ The system evaluates network performance across multiple scenarios, network size
 | PyTorch | Deep learning model development |
 | NumPy | Numerical computation |
 | Pandas | Data processing and analysis |
-| SciPy |
 | Matplotlib | Performance visualization |
 | GRU | Temporal feature extraction |
 | DQN | Reinforcement learning baseline |
@@ -307,20 +306,7 @@ The framework evaluates the following network performance metrics:
 - Network Fairness
 - Energy Fairness
 - Packet Retransmission
-
-## Statistical Analysis
-
-The performance evaluation includes:
-
-- Mean and standard deviation.
-- Paired Wilcoxon signed-rank test.
-- Holm multiple-comparison correction.
-- Paired mean-difference confidence intervals.
-- Rank-biserial effect size.
-- Comparative performance analysis.
-
-Statistical comparisons require multiple paired evaluation runs.
-
+- 
 ## Output Files
 
 The execution results are stored in the outputs directory by default.
@@ -351,7 +337,6 @@ The execution results are stored in the outputs directory by default.
 | runs.csv | Individual network evaluation results |
 | traces.csv | Interval-wise network performance records |
 | summary.csv | Aggregated performance metrics |
-| statistics.csv | Statistical comparison results |
 | PNG Files | High-resolution performance charts |
 | PDF Files | Performance visualization reports |
 
@@ -388,8 +373,6 @@ The DQN model is trained using five separate network episodes.
 
 No external dataset or API is required.
 
-## Conclusion
+## Criteria
 
 EnergyGPT-Edge provides an integrated approach to predictive power-aware traffic steering in battery-constrained Edge-IoT networks.
-
-By combining multi-branch GRU networks, adaptive feature fusion, multi-task prediction, and intelligent traffic management, the framework enables systematic evaluation of energy efficiency, network reliability, communication performance, and resource utilization across diverse network conditions.
