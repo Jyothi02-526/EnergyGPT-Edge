@@ -1,5 +1,5 @@
 [![DOI](https://zenodo.org/badge/github/1489828606.svg)](https://doi.org/10.5281/zenodo.25011230)
-[EnergyGPT-Edge Documentation](https://github.com/Jyothi02-526/EnergyGPT-Edge/blob/main/README.md)
+[README.md](https://raw.githubusercontent.com/Jyothi02-526/EnergyGPT-Edge/main/README.md)
 # EnergyGPT-Edge
 
 ## Predictive Power-Aware Traffic Steering for Battery-Constrained Edge-IoT Networks
