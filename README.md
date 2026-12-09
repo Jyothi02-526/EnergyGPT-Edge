@@ -58,7 +58,7 @@ The EnergyGPT-Edge framework consists of the following stages:
 
 ### 1. Network Environment
 
-The network simulation environment consists of multiple battery-powered IoT nodes communicating through three gateways.
+The network environment consists of multiple battery-powered IoT nodes communicating through three gateways.
 
 The environment monitors battery status, traffic conditions, packet queues, transmission activity, and gateway congestion.
 
@@ -109,7 +109,7 @@ The system evaluates network performance across multiple scenarios, network size
 | PyTorch | Deep learning model development |
 | NumPy | Numerical computation |
 | Pandas | Data processing and analysis |
-| SciPy | Statistical analysis |
+| SciPy |
 | Matplotlib | Performance visualization |
 | GRU | Temporal feature extraction |
 | DQN | Reinforcement learning baseline |
@@ -139,7 +139,7 @@ The system evaluates network performance across multiple scenarios, network size
 
 | File | Description |
 |---|---|
-| main.py | Model training, simulation, evaluation, and visualization |
+| main.py | Model training, evaluation, and visualization |
 | core.py | Network environment, prediction models, and traffic steering algorithms |
 | requirements.txt | Required Python dependencies |
 | test_core.py | Core functionality testing |
@@ -222,7 +222,6 @@ Run a short execution test:
 | Configuration | Demo | Standard | Full |
 |---|---:|---:|---:|
 | IoT Nodes | 20 | 50, 100 | 50, 100, 150, 200 |
-| Default Simulation Steps | 100 | 1000 | 1000 |
 | Training Epochs | 3 | 25 | 50 |
 | Repetitions | 1 | 3 | 10 |
 | Network Scenarios | 5 | 5 | 5 |
@@ -236,7 +235,6 @@ Full mode is configured to execute 2,600 simulation runs.
 |---|---|
 | Network Area | 100 m x 100 m |
 | Number of Gateways | 3 |
-| Simulation Interval | 100 ms |
 | Node Queue Capacity | 50 packets |
 | Gateway Queue Capacity | 100 packets |
 | Maximum Retries | 2 |
@@ -376,7 +374,7 @@ Performance charts are exported in PNG and PDF formats, with PNG charts saved at
 
 ## Data Processing and Model Training
 
-The framework uses network simulation episodes for model training, validation, and testing.
+The framework uses network  episodes for model training, validation, and testing.
 
 The prediction model follows the following data partition:
 
@@ -390,48 +388,8 @@ The DQN model is trained using five separate network episodes.
 
 No external dataset or API is required.
 
-## Implementation Notes
+## Conclusion
 
-- The network environment uses interval-based packet transmission.
-- Low-power transmission uses a simplified energy consumption model.
-- Packet aggregation accounts for communication header savings.
-- Network lifetime is measured using the 20% node depletion threshold.
-- Pending packets are considered in packet delivery ratio calculations.
-- Successful radio admission is measured separately from end-to-end packet delivery.
-- Network configurations are managed through Python.
-- The framework operates in a simulation environment rather than a live IoT deployment.
-- Full-scale performance results can be obtained by executing full mode.
+EnergyGPT-Edge provides an integrated approach to predictive power-aware traffic steering in battery-constrained Edge-IoT networks.
 
-## Advantages
-
-- Predictive network management.
-- Energy-aware traffic steering.
-- Adaptive gateway selection.
-- Integrated deep learning architecture.
-- Multi-scenario network evaluation.
-- Scalable network configuration.
-- Automated performance reporting.
-- Reproducible comparative evaluation.
-- CPU-compatible execution.
-
-## Applications
-
-- Edge Computing
-- Internet of Things
-- Wireless Sensor Networks
-- Smart Agriculture
-- Smart Cities
-- Industrial IoT
-- Battery-Powered Monitoring Systems
-- Intelligent Network Management
-- Energy-Aware Communication Systems
-
-## Future Enhancements
-
-- Integration with physical IoT devices.
-- Real-time network monitoring.
-- Multi-hop communication support.
-- Advanced wireless communication protocols.
-- Hardware-based performance validation.
-- Cloud and edge platform integration.
-- Dynamic network topology management.
+By combining multi-branch GRU networks, adaptive feature fusion, multi-task prediction, and intelligent traffic management, the framework enables systematic evaluation of energy efficiency, network reliability, communication performance, and resource utilization across diverse network conditions.
